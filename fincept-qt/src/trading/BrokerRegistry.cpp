@@ -17,6 +17,7 @@
 #include "trading/brokers/kotak/KotakBroker.h"
 #include "trading/brokers/motilal/MotilalBroker.h"
 #include "trading/brokers/saxo/SaxoBankBroker.h"
+#include "trading/brokers/shioaji/ShioajiBroker.h"
 #include "trading/brokers/shoonya/ShoonyaBroker.h"
 #include "trading/brokers/tradier/TradierBroker.h"
 #include "trading/brokers/upstox/UpstoxBroker.h"
@@ -129,6 +130,9 @@ void BrokerRegistry::register_all() {
 
     // EU brokers
     brokers_["saxobank"] = std::make_unique<SaxoBankBroker>();
+
+    // Taiwan brokers
+    brokers_["shioaji"] = std::make_unique<ShioajiBroker>();
 
     LOG_INFO("BrokerRegistry", QString("Registered %1 brokers").arg(brokers_.size()));
 }

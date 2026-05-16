@@ -916,6 +916,8 @@ set(TRADING_SOURCES
     src/trading/brokers/ibkr/IBKRBroker.cpp
     src/trading/brokers/tradier/TradierBroker.cpp
     src/trading/brokers/saxo/SaxoBankBroker.cpp
+    # Taiwan brokers
+    src/trading/brokers/shioaji/ShioajiBroker.cpp
 
     # Instrument system (Phase 1)
     src/trading/instruments/InstrumentRepository.cpp
@@ -2103,6 +2105,7 @@ set_source_files_properties(
     src/trading/brokers/ibkr/IBKRBroker.cpp
     src/trading/brokers/tradier/TradierBroker.cpp
     src/trading/brokers/saxo/SaxoBankBroker.cpp
+    src/trading/brokers/shioaji/ShioajiBroker.cpp
     PROPERTIES SKIP_UNITY_BUILD_INCLUSION TRUE
 )
 
@@ -2225,6 +2228,7 @@ set_source_files_properties(
     src/trading/brokers/ibkr/IBKRBroker.cpp
     src/trading/brokers/tradier/TradierBroker.cpp
     src/trading/brokers/saxo/SaxoBankBroker.cpp
+    src/trading/brokers/shioaji/ShioajiBroker.cpp
     src/trading/websocket/ZerodhaWebSocket.cpp
     src/trading/websocket/AngelOneWebSocket.cpp
     PROPERTIES SKIP_UNITY_BUILD_INCLUSION TRUE

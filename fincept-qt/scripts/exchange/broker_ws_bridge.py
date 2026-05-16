@@ -362,6 +362,11 @@ def _create_adapter(broker: str):
         "fivepaisa": ("broker.fivepaisa.streaming.fivepaisa_adapter", "FivePaisaWebSocketAdapter"),
     }
 
+    # Shioaji has its own dedicated bridge script
+    if broker_lower == "shioaji":
+        emit_error(broker, "Use shioaji_ws_bridge.py for Shioaji streaming")
+        return None
+
     if broker_lower not in BROKER_MODULE_MAP:
         emit_error(broker, f"Broker '{broker}' not in bridge map")
         return None
